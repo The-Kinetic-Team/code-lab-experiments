@@ -31,8 +31,15 @@
 ### Starting an Experiment
 1. Identify the category: Is this UI, API, logic, or utils?
 2. Copy the `experiments/feature_name` template into the appropriate subdirectory
-3. Keep artifacts small and focused; move to main repo when stable
+3. Keep artifacts small and focused; move to main repo when ready
 4. Document any findings in `docs/` for future reference
+
+### Moving Work to Main Repo
+An experiment is ready to move when it meets these criteria:
+- **Tests**: Has unit or integration tests that validate core behavior
+- **Documentation**: Includes a `README.md` explaining purpose, usage, and API
+- **Ownership**: A clear owner or team is assigned to maintain it
+- **Clean state**: Temporary code, debug files, and TODO comments have been resolved
 
 ### Book/Writing Projects
 Follow the **Writing Process** (see `docs/workflows/writing-process.md`):
@@ -63,10 +70,16 @@ Follow the **Writing Process** (see `docs/workflows/writing-process.md`):
 - **Cross-reference with `.gitkeep`** - Empty directories should have `.gitkeep` to preserve structure
 
 ## Common Tasks
-- **Add new feature experiment** → Copy `experiments/feature_name` to `experiments/{category}/{new_feature}`
-- **Test TypeScript patterns** → Add to `playground/ts-tests`
-- **Start a new book** → Duplicate the `docs/books/demo-book` structure and update manifests
-- **Share a checklist** → Copy from `workflows/` and adapt inline; keep original as reference
+- **Add new feature experiment**: Copy `experiments/feature_name` to `experiments/{category}/{new_feature}`
+- **Test TypeScript patterns**: Add to `playground/ts-tests`
+- **Start a new book**: Duplicate the `docs/books/demo-book` structure and update manifests
+- **Share a checklist**: Copy from `workflows/` and adapt inline; keep original as reference
+
+## Tooling & Configuration
+This repo uses Markdown for documentation and sketches. For code experiments:
+- Check the main IDE repository for canonical linting, formatting, and TypeScript configurations
+- When adding code (TypeScript, JavaScript, etc.), ensure it aligns with the main repo's toolchain
+- Use `.gitkeep` to preserve empty experiment directories
 
 ---
 Updated: January 10, 2026 | Scope: Full project structure and workflows
